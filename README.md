@@ -1,5 +1,7 @@
 # Awesome Azhari Studio
 
+[![Download ZIP](https://img.shields.io/badge/Download-Repo%20ZIP-2EA44F?logo=github&logoColor=white)](https://github.com/amrhasanain/awesome-azhari-studio/archive/refs/heads/main.zip)
+
 [![Claude](https://img.shields.io/badge/Claude-Plugin-D97757?logo=claude&logoColor=white)](https://claude.ai/plugins)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Plugin-D97757?logo=claude&logoColor=white)](https://code.claude.com/docs/en/plugins/install)
 [![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-Skill-4285F4?logo=google&logoColor=white)](https://antigravity.google/docs/skills/)
@@ -20,6 +22,7 @@ Awesome-azhari-studio/
 ├── LICENSE
 ├── .claude-plugin/marketplace.json
 └── plugins/awesome-azhari-studio/
+    ├── .antigravity-plugin/plugin.json
     ├── .claude-plugin/plugin.json
     └── skills/awesome-azhari-studio/SKILL.md
 ```
@@ -83,6 +86,25 @@ Then give Claude the path to your audio file.
 
 For a project-only setup, copy `SKILL.md` from the folder shown above into `.claude/skills/awesome-azhari-studio/SKILL.md` inside your project. You can then use `/awesome-azhari-studio` in that project. There’s no need to install the plugin as well.
 
+## Install in Google Antigravity
+
+### Install from the GitHub ZIP on Windows
+
+1. [Download the repository ZIP](https://github.com/amrhasanain/awesome-azhari-studio/archive/refs/heads/main.zip), or open the repository and select **Code → Download ZIP**.
+2. Extract the ZIP. Open the extracted folder, then open `plugins`.
+3. Copy the entire `awesome-azhari-studio` folder from inside `plugins`.
+4. Press **Win + R**, enter the path below, and press Enter. Create the `plugins` folder if it doesn’t exist.
+
+```text
+%USERPROFILE%\.gemini\config\plugins
+```
+
+5. Paste `awesome-azhari-studio` into that folder. Make sure it contains `.antigravity-plugin/plugin.json` and `skills/awesome-azhari-studio/SKILL.md`.
+6. Reopen Antigravity Desktop and look for **Awesome Azhari Studio** under **Plugins → Installed**.
+
+To use it in chat, type `/awesome-azhari-studio` and provide your audio file.
+
+This installs the plugin locally across your workspaces. It won’t appear in the public Marketplace unless it has been published there.
 ## Example prompt
 
 ```text
