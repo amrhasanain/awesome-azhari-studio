@@ -45,18 +45,13 @@ The plugin doesn’t include the rendering tools or transcription models. Claude
 
 The original skill was written for Google Antigravity. When using it in Claude, ask Claude to use the appropriate Claude skill locations and adapt the setup steps to your environment.
 
-## Claude Desktop
 
-### Upload the plugin
+## Install in Claude Desktop
 
-1. Open **Plugins** in the sidebar. Depending on your version, you may find it under **Customize → Plugins**.
-2. Choose **Add → Upload plugin** and select `awesome-azhari-studio-plugin.zip`.
-3. Enable the plugin if prompted. If file creation is unavailable, check that **Create and edit files** or **Code execution and file creation** is enabled in Settings. Your organization may manage these settings.
-4. Start a new conversation, attach your audio, and ask Claude to use Awesome Azhari Studio. Choose a screen format when prompted.
-
-If you only want the skill, upload `awesome-azhari-studio-skill.zip` through **Skills → Create skill → Upload a skill**, if that option is available. You only need one of the two ZIP files.
-
-Uploading a plugin to your account doesn’t give a chat automatic access to files on your computer. For local rendering, open the **Code** tab in Claude Desktop, start a local session, and select your project folder. Make sure the session can access the audio and the tools listed above.
+1. Open **Customize → Plugins**.
+2. Select **Add → Add marketplace → Add from a repository**.
+3. Enter `github.com/amrhasanain/awesome-azhari-studio/`.
+4. Add **Awesome Claude Duck** from the marketplace.
 
 ## Claude Code on Windows
 
