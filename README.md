@@ -20,6 +20,7 @@ Awesome-azhari-studio/
 ├── LICENSE
 ├── .claude-plugin/marketplace.json
 └── plugins/awesome-azhari-studio/
+    ├── .antigravity-plugin/plugin.json
     ├── .claude-plugin/plugin.json
     └── skills/awesome-azhari-studio/SKILL.md
 ```
