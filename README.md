@@ -1,5 +1,13 @@
 # Awesome Azhari Studio
 
+[![Claude](https://img.shields.io/badge/Claude-Plugin-D97757?logo=claude&logoColor=white)](https://claude.ai/plugins)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-Plugin-D97757?logo=claude&logoColor=white)](https://code.claude.com/docs/en/plugins/install)
+[![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-Skill-4285F4?logo=google&logoColor=white)](https://antigravity.google/docs/skills/)
+[![HyperFrames](https://img.shields.io/badge/HyperFrames-Rendering-6D28D9)](https://github.com/heygen-com/hyperframes)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-Required-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
+
 Turn an audio recording into an animated film with Claude and HyperFrames. The studio builds scenes around the recording, supports Arabic captions, and keeps the finished film the same length as the audio.
 
 Music is turned off by default and must not be added to the final film. Subtle sound effects are welcome when they match the action. If the recording already contains music, the skill attempts to isolate the voice while preserving its timing. If the separation affects the voice or leaves audible music behind, provide a clean voice track.
