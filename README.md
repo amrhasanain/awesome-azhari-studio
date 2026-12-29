@@ -4,6 +4,7 @@
 
 [![Claude](https://img.shields.io/badge/Claude-Plugin-D97757?logo=claude&logoColor=white)](https://claude.ai/plugins)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Plugin-D97757?logo=claude&logoColor=white)](https://code.claude.com/docs/en/plugins/install)
+[![Codex](https://img.shields.io/badge/Codex-Skill-10A37F?logo=openai&logoColor=white)](https://openai.com/codex/)
 [![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-Skill-4285F4?logo=google&logoColor=white)](https://antigravity.google/docs/skills/)
 [![HyperFrames](https://img.shields.io/badge/HyperFrames-Rendering-6D28D9)](https://github.com/heygen-com/hyperframes)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
@@ -48,7 +49,6 @@ The plugin doesn’t include the rendering tools or transcription models. Claude
 
 The original skill was written for Google Antigravity. When using it in Claude, ask Claude to use the appropriate Claude skill locations and adapt the setup steps to your environment.
 
-
 ## Install in Claude Desktop
 
 1. Open **Customize → Plugins**.
@@ -64,15 +64,15 @@ If Claude Code isn’t installed yet, follow the [official setup guide](https://
 winget install Anthropic.ClaudeCode
 ```
 
-Open a new PowerShell window and check the installation with `claude --version`. Then add the local marketplace and install the plugin.
+Open a new PowerShell window and check the installation with `claude --version`. Then add the marketplace from GitHub and install the plugin.
 
 ```powershell
-claude plugin marketplace add "C:\Users\khali\Desktop\Awesome-azhari-studio"
+claude plugin marketplace add [https://github.com/amrhasanain/awesome-azhari-studio](https://github.com/amrhasanain/awesome-azhari-studio)
 claude plugin install awesome-azhari-studio@awesome-azhari-studio-marketplace
 claude plugin list
 ```
 
-If you move the folder, replace the path in the first command. The plugin installs at user scope by default, so you can use it across projects.
+The plugin installs at user scope by default, so you can use it across projects.
 
 Open your video project folder in PowerShell and run `claude`. If a session was already open during installation, run `/reload-plugins` or start a new session. You can invoke the skill with
 
@@ -105,6 +105,7 @@ For a project-only setup, copy `SKILL.md` from the folder shown above into `.cla
 To use it in chat, type `/awesome-azhari-studio` and provide your audio file.
 
 This installs the plugin locally across your workspaces. It won’t appear in the public Marketplace unless it has been published there.
+
 ## Example prompt
 
 ```text
@@ -118,7 +119,7 @@ By default, the studio pauses after preparing the preview. Reply with `go` to co
 ## Troubleshooting
 
 - **The plugin doesn’t appear.** Start a new session or run `/reload-plugins` in Claude Code. Check `claude plugin list` to confirm it’s installed.
-- **Claude can’t find the marketplace.** Make sure the path points to the folder containing `.claude-plugin/marketplace.json`.
+- **Claude can’t find the marketplace.** Make sure the repository URL is accessible and contains `.claude-plugin/marketplace.json`.
 - **A tool isn’t found.** Check your PATH and open a new terminal after installing the tool. For local rendering, use a local Code session.
 - **Music remains in the voice track.** Voice separation can introduce artifacts. If the result isn’t clean, provide a music-free recording.
 - **The ZIP won’t upload.** Use the plugin ZIP for the plugin uploader or the skill ZIP for the skill uploader. Check whether your account allows custom uploads.
