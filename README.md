@@ -67,7 +67,7 @@ winget install Anthropic.ClaudeCode
 Open a new PowerShell window and check the installation with `claude --version`. Then add the marketplace from GitHub and install the plugin.
 
 ```powershell
-claude plugin marketplace add [https://github.com/amrhasanain/awesome-azhari-studio](https://github.com/amrhasanain/awesome-azhari-studio)
+claude plugin marketplace add https://github.com/amrhasanain/awesome-azhari-studio
 claude plugin install awesome-azhari-studio@awesome-azhari-studio-marketplace
 claude plugin list
 ```
