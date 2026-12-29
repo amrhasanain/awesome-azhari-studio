@@ -13,7 +13,7 @@
 [![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-Required-007808?logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
 </div>
-Turn an audio recording into an animated film with Claude and HyperFrames. The studio builds scenes around the recording, supports Arabic captions, and keeps the finished film the same length as the audio.
+Turn an audio recording into an animated film with Claude, Claude Code, Antigravity, or Codex and HyperFrames. The studio builds scenes around the recording, supports Arabic captions, and keeps the finished film the same length as the audio.
 
 Music is turned off by default and must not be added to the final film. Subtle sound effects are welcome when they match the action. If the recording already contains music, the skill attempts to isolate the voice while preserving its timing. If the separation affects the voice or leaves audible music behind, provide a clean voice track.
 
