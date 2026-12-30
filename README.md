@@ -49,7 +49,6 @@ ffprobe -version
 
 The plugin doesn’t include the rendering tools or transcription models. Claude may need to download additional dependencies for your first project. Review any installation commands before running them.
 
-The original skill was written for Google Antigravity. When using it in Claude, ask Claude to use the appropriate Claude skill locations and adapt the setup steps to your environment.
 
 ## Install in Claude Desktop
 
