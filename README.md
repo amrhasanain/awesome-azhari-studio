@@ -56,7 +56,7 @@ The original skill was written for Google Antigravity. When using it in Claude, 
 1. Open **Customize → Plugins**.
 2. Select **Add → Add marketplace → Add from a repository**.
 3. Enter `github.com/amrhasanain/awesome-azhari-studio/`.
-4. Add **Awesome Claude Duck** from the marketplace.
+4. Add **Awesome Azhari Studio** from the marketplace.
 
 ## Claude Code on Windows
 
