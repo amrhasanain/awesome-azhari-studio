@@ -90,6 +90,22 @@ Then give Claude the path to your audio file.
 For a project-only setup, copy `SKILL.md` from the folder shown above into `.claude/skills/awesome-azhari-studio/SKILL.md` inside your project. You can then use `/awesome-azhari-studio` in that project. There’s no need to install the plugin as well.
 
 ## Install in Google Antigravity
+### Install with Antigravity CLI (`agy`)
+Install directly from this branch in PowerShell:
+```powershell
+agy plugin install https://github.com/amrhasanain/awesome-azhari-studio/tree/antigravity
+```
+## Use
+
+Start an Antigravity conversation, invoke `/awesome-azhari-studio`, and provide your audio file.
+
+For example:
+
+> /awesome-azhari-studio
+> 
+> Turn audio.wav into a 9:16 animated video. Preserve the voice and timing, add subtle sound effects where appropriate, and show me the preview before rendering.
+
+The skill prepares a preview for review before the final render by default. The final delivery includes an MP4 and quality checks.
 
 ### Install from the GitHub ZIP on Windows
 
@@ -111,8 +127,9 @@ This installs the plugin locally across your workspaces. It won’t appear in th
 
 ## Example prompt
 
-```text
-Use Awesome Azhari Studio to turn audio.wav into a 9:16 animated video.
+```powershell
+/awesome-azhari-studio
+Turn audio.wav into a 9:16 animated video.
 Keep the original voice and timing. Don’t add music. Use subtle sound
 effects where they fit the action. Show me the preview before the final render.
 ```
