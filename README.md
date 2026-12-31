@@ -22,6 +22,7 @@ Music is turned off by default and must not be added to the final film. Subtle s
 ```text
 Awesome-azhari-studio/
 ├── README.md
+├── .gitignore
 ├── LICENSE
 ├── .claude-plugin/marketplace.json
 └── plugins/awesome-azhari-studio/
