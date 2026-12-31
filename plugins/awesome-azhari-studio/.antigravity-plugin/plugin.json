@@ -2,7 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "awesome-azhari-studio",
   "displayName": "Awesome Azhari Studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "logo": "logo.png",
   "description": "Create animated films from audio using HyperFrames, with Arabic captions and sound effects.",
   "author": {
     "name": "Amr Hasanain"

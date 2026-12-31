@@ -1,6 +1,7 @@
 {
   "name": "awesome-azhari-studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "icon": "./logo.png",
   "description": "Creates polished animated videos from an audio file",
   "author": {
     "name": "Amr Hasanain"
