@@ -27,6 +27,7 @@ Awesome-azhari-studio/
 └── plugins/awesome-azhari-studio/
     ├── .antigravity-plugin/plugin.json
     ├── .claude-plugin/plugin.json
+    ├── logo.png
     └── skills/awesome-azhari-studio/SKILL.md
 ```
 
