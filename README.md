@@ -24,12 +24,18 @@ Awesome-azhari-studio/
 ├── README.md
 ├── .gitignore
 ├── LICENSE
-├── .claude-plugin/marketplace.json
-└── plugins/awesome-azhari-studio/
-    ├── .antigravity-plugin/plugin.json
-    ├── .claude-plugin/plugin.json
-    ├── logo.png
-    └── skills/awesome-azhari-studio/SKILL.md
+├── .claude-plugin/
+│   └── marketplace.json
+└── plugins/
+    └── awesome-azhari-studio/
+        ├── .antigravity-plugin/
+        │   └── plugin.json
+        ├── .claude-plugin/
+        │   └── plugin.json
+        ├── logo.png
+        └── skills/
+            └── awesome-azhari-studio/
+                └── SKILL.md
 ```
 
 Claude loads `SKILL.md` when you install the plugin.
