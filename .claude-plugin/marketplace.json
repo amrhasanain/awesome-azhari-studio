@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "A plugin marketplace for Awesome Azhari Studio, which creates animated videos from audio using HyperFrames.",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {
       "name": "awesome-azhari-studio",
       "source": "./plugins/awesome-azhari-studio",
       "description": "Creates animated videos from audio using HyperFrames.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Amr Hasanain"
       }
