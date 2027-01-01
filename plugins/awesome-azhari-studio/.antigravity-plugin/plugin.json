@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "awesome-azhari-studio",
+  "displayName": "Awesome Azhari Studio",
+  "version": "1.2.0",
+  "logo": "logo.png",
+  "description": "Create animated films from audio using HyperFrames, with Arabic captions and sound effects.",
+  "author": {
+    "name": "Amr Hasanain"
+  },
+  "suggestedPrompts": [
+    "Turn this audio into an animated video without music."
+  ],
+  "repository": "https://github.com/amrhasanain/awesome-azhari-studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "animation",
+    "video",
+    "arabic",
+    "hyperframes",
+    "motion-graphics",
+    "audio-to-video"
+  ]
+}
