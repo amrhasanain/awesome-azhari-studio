@@ -1,8 +1,4 @@
-<div align="center">
-
 # Awesome Azhari Studio
-  
-</div>
 
 Create animated films from audio with HyperFrames, including Arabic captions, subtle sound effects, and quality checks.
 
@@ -31,7 +27,7 @@ For local rendering, install Node.js 22 or later with npm and npx, Python 3, and
 Start an Antigravity conversation, invoke `/awesome-azhari-studio`, and provide your audio file.
 
 For example:
->/awesome-azhari-studio
+
 > Turn audio.wav into a 9:16 animated video. Preserve the voice and timing, add subtle sound effects where appropriate, and show me the preview before rendering.
 
 The skill prepares a preview for review before the final render by default. The final delivery includes an MP4 and quality checks.
