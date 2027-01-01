@@ -28,6 +28,7 @@ Start an Antigravity conversation, invoke `/awesome-azhari-studio`, and provide 
 
 For example:
 
+> /awesome-azhari-studio
 > Turn audio.wav into a 9:16 animated video. Preserve the voice and timing, add subtle sound effects where appropriate, and show me the preview before rendering.
 
 The skill prepares a preview for review before the final render by default. The final delivery includes an MP4 and quality checks.
